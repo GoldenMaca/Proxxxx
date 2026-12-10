@@ -1,0 +1,41 @@
+:root {
+  --blue: #138b79;
+}
+
+.browser-shell {
+  box-shadow: 0 18px 60px rgb(22 91 80 / 10%);
+}
+
+.tab-indicator,
+.status-dot {
+  background: #4ab39f;
+}
+
+.brand-mark {
+  border-color: #d7eee8;
+  background: linear-gradient(145deg, #eef9f5, #fff);
+  box-shadow: 0 7px 22px rgb(19 139 121 / 11%);
+}
+
+.brand-mark svg {
+  fill: none;
+  stroke: #138b79;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+}
+
+.safeprox-mark + h1 {
+  letter-spacing: -1.6px;
+}
+
+.safeprox-mark ~ .home-search:focus-within {
+  border-color: #8bcfc1;
+  box-shadow: 0 0 0 3px rgb(19 139 121 / 12%);
+}
+
+.browser-message {
+  border-color: #d2e8e2;
+  background: #f3fbf8;
+  color: #236657;
+}
